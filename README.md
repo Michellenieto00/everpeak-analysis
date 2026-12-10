@@ -1,14 +1,36 @@
-# everpeak-analysis
-Este repositorio contiene un analysis realizado en el sprint 6 
-el data set de  "everpeak-retais". incluye 2,000 ordenes de clientes faltantes y problemas de calidad diseñados para simular datos reales de retail. :contentReference[oacite:2]{intex=2}
+# EverPeak Retail Analysis – Sprint 6
 
-##contenido del repositorio
+Este repositorio contiene el análisis realizado durante el Sprint 6 del caso EverPeak–SilverBasket.
 
-Notebook principal con limpieza , EDA, distribuciones , outliers y concluisiones.
+El dataset `everpeak_retail` incluye 2,000 órdenes de clientes con valores faltantes, sentinels, outliers y problemas de calidad diseñados para simular datos reales del retail. :contentReference[oaicite:2]{index=2}
 
-#como abrir el notebook en google colab
+## 📂 Contenido del repositorio
 
-haz click en el siguiente boton
-[open in colab!](https://colab.research.google.com/drive/18O1xkou-ADzS-B-cHl-nawlrDQkMpiMY?usp=sharing)
+- `notebooks/everpeak_analysis.ipynb`
+  → Notebook principal con limpieza, EDA, distribuciones, outliers y conclusiones.
 
-0;
+## ▶ Cómo abrir el notebook en Google Colab
+
+Haz clic en el siguiente botón:
+
+[![Open In Colab](https://colab.research.google.com/drive/18O1xkou-ADzS-B-cHl-nawlrDQkMpiMY?usp=sharing)
+
+
+O:
+
+1. Abre el archivo `.ipynb` en GitHub
+2. Haz clic en **Open in Colab**
+
+## 📘 Cómo reproducir el análisis
+
+1. Abre `notebooks/everpeak_analysis.ipynb`
+2. Ejecuta las celdas en orden
+3. El notebook carga automáticamente el dataset desde `/data/` o desde un enlace público (según corresponda)
+
+## 🧠 Objetivo del análisis
+
+- Identificar problemas de calidad de datos
+- Construir un pipeline de limpieza reproducible
+- Analizar comportamientos, distribuciones y outliers
+- Generar insights para el equipo de Estrategia e Integración de EverPeak
+
